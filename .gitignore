@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+
+
+venv/
+.env
+__pycache__/
+venv/
+venv/
+venv/
+venv/
+venv/
+venv/
+*.pyc
+__pycache__/
